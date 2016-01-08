@@ -30,7 +30,6 @@ AnimatedBoundedRangeModel will not immediately jump to given value, instead it w
 
 ## BCLayout
 BCLayout - like BorderLayout but components may be also placed in corners.
-Obsolete since JNodeLayout is there!
 
 ## GScrollBar, GScrollPane
 GScrollPane - is an enhanced JScrollPane with (possibly) modified scroll
