@@ -17,7 +17,7 @@ These components extends functionality of JMenu/JPopupMenu with possibility to g
 Each group will be separeted by GSeparator automaticaly and can be shown or hidden just by click on GSeparator.
 
 ## OneClickSlider
-JSlider with will jump to clicked Location.
+JSlider will jump to clicked Location.
 
 ## JRangeSlider
 JSlider with two thumbs.
